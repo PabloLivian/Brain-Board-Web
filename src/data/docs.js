@@ -133,6 +133,14 @@ export const DOCS_SECTIONS = [
       { type: 'h3', text: 'Índice de secciones' },
       { type: 'p', text: 'El botón de lista de la barra superior enseña los marcos y cabeceras del tablero para saltar a cualquiera de ellos. Muy útil en tableros grandes. Los marcos que están dentro de otros salen debajo de su marco, como en un árbol, y la plantilla **Título para índice** añade un título suelto a la lista.' },
       { type: 'shot', id: 'indice', caption: 'Índice de secciones del tablero.' },
+      { type: 'h3', id: 'marcos-compartidos', text: 'Marcos compartidos entre tableros' },
+      { type: 'p', text: 'Un marco puede estar en varios tableros a la vez: por ejemplo, tus «Proyectos» en el tablero de la industria y en el de IA. Lo que cambies dentro en cualquiera de ellos (un texto, una imagen nueva, algo que muevas o borres) se cambia en todos.' },
+      { type: 'list', items: [
+        'Selecciona el marco y pulsa **Compartir en otro tablero** en su barra de propiedades. Elige los tableros: el marco aparece a la derecha de todo lo que tengan.',
+        'La etiqueta del marco lleva un icono con el número de tableros. Al pulsarlo puedes **ir a los otros tableros**, compartirlo en más o **dejar de compartirlo** en ese tablero (se queda como un marco normal).',
+        'Cada tablero lo coloca donde quiera: moverlo en uno no lo mueve en los demás. Borrarlo en un tablero solo lo quita de ese.',
+        '{{Ctrl+Z}} también se deshace en los otros tableros. Copiar, duplicar o exportar el marco da un marco normal, sin compartir.',
+      ] },
     ],
   },
   {
@@ -241,7 +249,6 @@ export const DOCS_SECTIONS = [
         'Añade la carpeta que te han compartido a tus archivos para que se sincronice en tu ordenador. En **Google Drive** (drive.google.com): **Compartido conmigo** → clic derecho en la carpeta → **Organizar → Añadir acceso directo** a «Mi unidad». En **OneDrive** (onedrive.live.com): **Compartido** → abre la carpeta → **Agregar acceso directo a Mis archivos**.',
         'En Brain Board: **Nuevo tablero → Unirme a un tablero de equipo** y elige esa carpeta.',
       ] },
-      { type: 'note', tone: 'info', text: 'Con OneDrive, Brain Board puede avisarte de que la carpeta no está dentro de Google Drive: no pasa nada, el tablero funciona igual.' },
       { type: 'h3', text: 'Mientras trabajáis' },
       { type: 'list', items: [
         'Los cambios de cada uno le llegan al otro en unos segundos (lo que tarde Google Drive u OneDrive en subirlos y bajarlos), con un aviso de quién ha cambiado qué. Las imágenes viajan con el tablero.',

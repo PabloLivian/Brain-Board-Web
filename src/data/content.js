@@ -11,11 +11,11 @@ import {
 export const APP_INFO = {
   name: 'Brain Board',
   author: 'Pablo Livian',
-  version: 'v1.0.13',
-  installerName: 'Brain-Board-Setup-1.0.13.exe',
+  version: 'v1.0.14',
+  installerName: 'Brain-Board-Setup-1.0.14.exe',
   installerUrl: '#descarga',
   directDownloadFile:
-    'https://github.com/PabloLivian/BrainBoard/releases/download/v1.0.13/Brain-Board-Setup-1.0.13.exe',
+    'https://github.com/PabloLivian/BrainBoard/releases/download/v1.0.14/Brain-Board-Setup-1.0.14.exe',
   size: '92.8 MB',
   os: 'Windows 10 / 11 (64-bit)',
   architecture: 'x64 Nativo',
@@ -113,8 +113,8 @@ export const BASICS = [
 ];
 
 export const CHANGELOG_LATEST = [
-  'Al soltar un marco o una plantilla dentro de otro marco, queda delante del contenedor y no detrás.',
-  'Arrastrar un marco metido en otro ya no se lleva el contenedor entero.',
-  'La plantilla Workflow sale con su fondo oscuro, la cabecera clara y el texto claro, igual en modo claro y oscuro.',
-  'El contenido de un marco soltado dentro de otro queda siempre por encima de su marco.',
+  'Marcos compartidos entre tableros: el mismo marco en varios tableros, y lo que cambias dentro en uno se cambia en todos.',
+  'Botón «Compartir en otro tablero» al seleccionar un marco, con un icono en su etiqueta para ir a los otros tableros o dejar de compartirlo.',
+  'Cada tablero coloca el marco donde quiera, borrarlo en uno solo lo quita de ese y Ctrl+Z también se deshace en los demás.',
+  'Los tableros de equipo funcionan también con una carpeta de OneDrive, igual que con Google Drive.',
 ];
